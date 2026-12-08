@@ -345,6 +345,7 @@
     var nextBtn = viewer.querySelector('#viewer-next');
     var closeBtn = viewer.querySelector('#viewer-close');
     var bookingBtn = viewer.querySelector('.viewer-bottom [data-open-booking]');
+    var bookingBtn = viewer.querySelector('.viewer-bottom [data-open-booking]');
 
     var items = [];
     var currentIndex = 0;
@@ -372,6 +373,7 @@
     }
 
     function openViewer(groupName, startSrc) {
+    if (bookingBtn) bookingBtn.textContent = groupName === 'products' ? 'Book Treatment' : 'Book Similar Look'; 
     if (bookingBtn) bookingBtn.textContent = groupName === 'products' ? 'Book Treatment' : 'Book Similar Look';
       var nodes = document.querySelectorAll('[data-lightbox-group="' + groupName + '"]');
       var seen = {};
