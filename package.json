@@ -1,0 +1,13 @@
+{
+  "name": "blossom-beauty-salon",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static HTML, CSS, and vanilla JavaScript website for Blossom Beauty Salon, Poovanthuruthu, Kottayam.",
+  "scripts": {
+    "dev": "node -e \"const h=require('http'),f=require('fs'),p=require('path'),m={'.html':'text/html;charset=utf-8','.css':'text/css;charset=utf-8','.js':'application/javascript;charset=utf-8','.jpeg':'image/jpeg','.jpg':'image/jpeg','.png':'image/png','.svg':'image/svg+xml','.json':'application/json'},r=process.cwd();h.createServer((q,s)=>{const u=decodeURIComponent((q.url||'/').split('?')[0]);const t=p.resolve(r,'.'+(u==='/'?'/index.html':u));if(!t.startsWith(r)||!f.existsSync(t)||f.statSync(t).isDirectory()){s.writeHead(404);return s.end('Not found');}s.writeHead(200,{'Content-Type':m[p.extname(t).toLowerCase()]||'application/octet-stream'});f.createReadStream(t).pipe(s);}).listen(3000,'0.0.0.0',()=>console.log('Static server running on http://0.0.0.0:3000'));\"",
+    "build": "node -e \"const f=require('fs'),p=require('path');f.rmSync('dist',{recursive:true,force:true});f.mkdirSync('dist',{recursive:true});for(const d of['index.html','pages','css','js','assets'])f.cpSync(d,p.join('dist',d),{recursive:true});console.log('Static build ready');\"",
+    "lint": "node --check js/main.js && node --check js/home.js",
+    "clean": "rm -rf dist"
+  }
+}
+

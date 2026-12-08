@@ -1,0 +1,6 @@
+{
+  "name": "Blossom Beauty Salon",
+  "description": "Blossom Beauty Salon in Poovanthuruthu, Kottayam — women's haircare, skincare, grooming, and bridal makeovers since 2012.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

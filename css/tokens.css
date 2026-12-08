@@ -1,0 +1,97 @@
+/* ==========================================================================
+   Blossom Beauty Salon — Design Tokens
+   Palette: Dark Oxblood / Burgundy + Warm Ivory / Cream + Muted Champagne Gold
+   Typography: Cormorant Garamond (Display) + Plus Jakarta Sans (Body / UI)
+   ========================================================================== */
+
+:root {
+  /* Core Brand Oxblood / Burgundy Surfaces */
+  --oxblood-deep: #1a050a;
+  --oxblood: #2b0810;
+  --oxblood-mid: #3a0b16;
+  --oxblood-raised: #4b101e;
+
+  /* Contrasting Warm Ivory & Soft Cream Surfaces */
+  --ivory: #faf6ef;
+  --cream: #f2eae0;
+  --cream-raised: #fffdf9;
+
+  /* Ink & Typography */
+  --bone: #faf6ef;
+  --bone-soft: #e6dcd0;
+  --dim-dark: #c4b3a6;
+  --ink-dark: #23070d;
+  --ink-muted: #5e4449;
+
+  /* Muted Champagne Gold Accents */
+  --gold: #c9a769;
+  --gold-bright: #e3c894;
+  --gold-deep: #87632a;
+  --stars: #d4b06a;
+
+  /* Hairlines & Borders */
+  --hair-dark: rgba(201, 167, 105, 0.22);
+  --hair-dark-strong: rgba(201, 167, 105, 0.45);
+  --hair-light: rgba(58, 11, 22, 0.14);
+  --hair-light-strong: rgba(58, 11, 22, 0.35);
+
+  /* Overlays, Scrims & Gradients */
+  --header-bg: rgba(26, 5, 10, 0.88);
+  --bar-bg: rgba(26, 5, 10, 0.94);
+  --on-photo: #faf6ef;
+  --on-photo-accent: #e3c894;
+  --idle-photo: rgba(250, 246, 239, 0.65);
+
+  --chrome-hero: linear-gradient(
+    168deg,
+    #fffdf9 0%,
+    #e3c894 24%,
+    #faf6ef 44%,
+    #b58f4f 64%,
+    #f2e5ce 82%,
+    #c9a769 100%
+  );
+  --chrome-light: linear-gradient(
+    168deg,
+    #2b0810 0%,
+    #6a2132 30%,
+    #23070d 55%,
+    #87632a 80%,
+    #2b0810 100%
+  );
+  --rule-dark: linear-gradient(90deg, transparent, rgba(201, 167, 105, 0.35), #e3c894, rgba(201, 167, 105, 0.35), transparent);
+  --rule-light: linear-gradient(90deg, transparent, rgba(58, 11, 22, 0.25), #3a0b16, rgba(58, 11, 22, 0.25), transparent);
+  --slot-bg-dark: radial-gradient(120% 80% at 20% 0%, rgba(227, 200, 148, 0.08), transparent 60%), linear-gradient(160deg, #340a14, #1a050a);
+  --slot-bg-light: radial-gradient(120% 80% at 20% 0%, rgba(255, 255, 255, 0.8), transparent 60%), linear-gradient(160deg, #f4ede3, #faf6ef);
+
+  /* Shadows & Radii */
+  --shadow-soft: 0 1px 2px rgba(35, 7, 13, 0.06), 0 14px 34px -20px rgba(35, 7, 13, 0.22);
+  --shadow-dark: 0 28px 64px -32px rgba(10, 2, 4, 0.85);
+  --radius-sm: 3px;
+  --radius-md: 8px;
+  --radius-lg: 14px;
+  --radius-xl: 22px;
+
+  /* Fonts */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  /* Layout & Scale */
+  --content: 1100px;
+  --header-h: 68px;
+  --bar-room: env(safe-area-inset-bottom, 0px);
+  --hero-title: clamp(2.65rem, min(8.2vw, 11.5svh), 6rem);
+  --title-line: 0.96;
+  --text-p: 1rem;
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-curtain: cubic-bezier(0.76, 0, 0.18, 1);
+  --grain: 0.03;
+  --green: #4fa974;
+  --closed: #d4897c;
+}
+
+@media (min-width: 1000px) {
+  :root {
+    --text-p: 1.0625rem;
+  }
+}
